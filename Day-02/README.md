@@ -93,62 +93,74 @@ These allow users to reserve computing capacity for their EC2 instances in a par
 
 ### Screenshot 3: Ubuntu AMI and Instance Type Selection
 
-<img width="600" alt="Screenshot-03" src="https://github.com/user-attachments/assets/b58bbb95-dd89-4d12-99c9-378eb516e601" />
+<img width="600" alt="day2-3" src="https://github.com/user-attachments/assets/0b1de5bb-7139-4706-905f-993bde4a700f" />
+
 
 
 ### Screenshot 4: Key Pair and Network Configuration
 
-<img width="600" alt="Screenshot-04" src="https://github.com/user-attachments/assets/79c6ae73-ab66-482e-9d24-548839f9c151" />
+<img width="600" alt="day2-4" src="https://github.com/user-attachments/assets/844b2541-45c5-4129-a314-3c21f84a97e7" />
+
 
 
 ### Screenshot 5: EC2 Storage Configuration
 
-<img width="600" alt="Screenshot-05" src="https://github.com/user-attachments/assets/72326a09-4791-42a3-bc31-ed1934204d9c" />
+<img width="600" alt="day2-5" src="https://github.com/user-attachments/assets/d2bde555-bcc0-4821-b42a-1cebdc118142" />
+
 
 
 ### Screenshot 6: Spot Instance Purchasing Option
 
-<img width="600" alt="Screenshot-06" src="https://github.com/user-attachments/assets/b8c80e12-f343-499c-8cff-d1682ae58222" />
+
+<img width="600" alt="day2-6" src="https://github.com/user-attachments/assets/be1541c9-9f76-4de1-b052-e60b192fb91b" />
 
 
 ### Screenshot 7: Final Instance Configuration
 
-<img width="600" alt="Screenshot-07" src="https://github.com/user-attachments/assets/f743ee65-e5fd-4a7a-88a5-4313cab18c23" />
+<img width="600" alt="day2-7" src="https://github.com/user-attachments/assets/6c45b3bd-4c16-4bdf-9c6d-a8d602dc6902" />
+
 
 
 ### Screenshot 8: Successful EC2 Instance Launch
 
-<img width="600" alt="Screenshot-08" src="https://github.com/user-attachments/assets/c93328d4-afce-4831-a9e9-1350bbb73413" />
+<img width="600" alt="day2-8" src="https://github.com/user-attachments/assets/83a85c11-485d-458b-a860-c4159baaa4ef" />
+
 
 
 ### Screenshot 9: EC2 Instances Dashboard
 
-<img width="600" alt="Screenshot-09" src="https://github.com/user-attachments/assets/30701e42-242a-449d-ba5a-ea375ecdc5b3" />
+<img width="600" alt="day2-9" src="https://github.com/user-attachments/assets/16203ebd-c639-433e-b864-df60f8b2ac99" />
+
 
 
 ### Screenshot 10: EC2 Instance Details
 
-<img width="600" alt="Screenshot-10" src="https://github.com/user-attachments/assets/02508d74-864f-4bce-bd47-21e6057b3dcf" />
+
+<img width="600" alt="day2-10" src="https://github.com/user-attachments/assets/c4d6963b-26dc-4abe-bebe-af570fe8c181" />
 
 
 ### Screenshot 11: Spot Request Details
 
-<img width="600" alt="Screenshot-11" src="https://github.com/user-attachments/assets/b0993669-d185-41cf-93db-341107a5cbd9" />
+<img width="600" alt="day2-11" src="https://github.com/user-attachments/assets/c14a0f18-17e5-465f-ba74-f19076e3c89e" />
+
 
 
 ### Screenshot 12: Selecting the EC2 Instance to Connect
 
-<img width="600" alt="Screenshot-12" src="https://github.com/user-attachments/assets/717bdeb7-0d1f-4554-a7b3-ed109958f85c" />
+<img width="600" alt="day2-12" src="https://github.com/user-attachments/assets/a57a9fb2-1fa2-41c9-b479-9ac14c56755a" />
+
 
 
 ### Screenshot 13: EC2 Instance Connect Options
 
-<img width="600" alt="Screenshot-13" src="https://github.com/user-attachments/assets/2fa724f8-c329-4183-8218-760795f0d05d" />
+<img width="600" alt="day2-13" src="https://github.com/user-attachments/assets/4fb27cff-8dfe-49d4-a929-67178724977e" />
+
 
 
 ### Screenshot 14: SSH Client Connection Instructions
 
-<img width="600" alt="Screenshot-14" src="https://github.com/user-attachments/assets/c2cdf023-78ca-49ab-b6ad-683bb6ff0c4a" />
+<img width="600" alt="day2-14" src="https://github.com/user-attachments/assets/95745c51-4a24-45cc-946e-5306475c809c" />
+
 
 
 ## 6. Result
