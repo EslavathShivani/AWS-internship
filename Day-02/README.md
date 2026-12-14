@@ -88,7 +88,7 @@ These allow users to reserve computing capacity for their EC2 instances in a par
 
 ### Screenshot 2: Launch Instance and Name Configuration
 
-<img width="600" alt="Screenshot-02" src="https://github.com/user-attachments/assets/5da7d829-f009-4906-ae41-cca8a8205819" />
+<img width="600" alt="day2-2" src="https://github.com/user-attachments/assets/a0602f89-46d2-4c48-8408-f1437516bdb0" />
 
 
 ### Screenshot 3: Ubuntu AMI and Instance Type Selection
