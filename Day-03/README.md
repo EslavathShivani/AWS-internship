@@ -29,55 +29,70 @@ To create an Amazon S3 bucket and understand how to store and manage files, logs
 
 ### Step 1 – AWS Management Console and searching for Amazon S3 service
 
-![Step 1](images/Screenshot-01.png)
+<img width="1900" height="908" alt="day3-1" src="https://github.com/user-attachments/assets/b197304e-2a4a-4d2f-91a5-74a793c374c8" />
+
 
 ### Step 2 - Amazon S3 dashboard and Create Bucket option
 
-![Step 2](images/Screenshot-02.png)
+<img width="1901" height="915" alt="day3-2" src="https://github.com/user-attachments/assets/2cf7ddb6-f151-418e-b4e3-e85e2826bf38" />
+
 
 ### Step 3 - Bucket type selection, namespace configuration and bucket name entry
 
-![Step 3](images/Screenshot-03.png)
+
+<img width="1903" height="913" alt="day3-3" src="https://github.com/user-attachments/assets/19267c02-b5d6-4916-99a5-dc43d3055671" />
 
 ### Step 4 - Object Ownership configuration and Block Public Access settings
 
-![Step 4](images/Screenshot-04.png)
+<img width="1901" height="909" alt="day3-4" src="https://github.com/user-attachments/assets/d4d3f533-adbd-48d0-86ba-1064cc8c4350" />
+
 
 ### Step 5 – Default encryption, server-side encryption and storage class configuration
 
-![Step 5](images/Screenshot-05.png)
+<img width="1906" height="910" alt="day3-5" src="https://github.com/user-attachments/assets/afd23c70-37ac-4bd6-b6ac-3abcba69c335" />
+
 
 ### Step 6 - Successful creation of the first S3 bucket
 
-![Step 6](images/Screenshot-06.png)
+<img width="1917" height="912" alt="day3-6" src="https://github.com/user-attachments/assets/eb930c02-2940-4959-bc40-f51f19ccb6ea" />
+
 
 ### Step 7 - Creating the second S3 bucket using Account Regional Namespace
 
-![Step 7](images/Screenshot-07.png)
+<img width="1901" height="907" alt="day3-7" src="https://github.com/user-attachments/assets/f328db19-9344-4337-8692-c9145c857b87" />
+
+
 
 ### Step 8 - Successful creation of the second S3 bucket with a custom name
 
-![Step 8](images/Screenshot-08.png)
+<img width="1920" height="917" alt="day3-8" src="https://github.com/user-attachments/assets/7186f433-5961-4bdb-b726-dc35e7a0b054" />
+
 
 ### Step 9 - Opening the S3 bucket and selecting the Upload option to add an object
 
-![Step 9](images/Screenshot-09.png)
+<img width="1901" height="912" alt="day3-9" src="https://github.com/user-attachments/assets/f61595fe-33a3-4602-a133-5476284d9be5" />
+
 
 ### Step 10 - Selecting a file from the computer and configuring the upload destination
 
-![Step 10](images/Screenshot-10.png)
+
+<img width="1901" height="906" alt="day3-10" src="https://github.com/user-attachments/assets/61d56262-7435-4c77-9b4f-2d3bf424f89a" />
 
 ### Step 11 - Successful file upload and upload status confirmation
 
-![Step 11](images/Screenshot-11.png)
+<img width="1920" height="908" alt="day3-11" src="https://github.com/user-attachments/assets/5892594f-131f-4a40-b8f4-c9fd3c095906" />
+
 
 ### Step 12 - Viewing the uploaded S3 object and checking its properties and details
 
-![Step 12](images/Screenshot-12.png)
+<img width="1903" height="912" alt="day3-12" src="https://github.com/user-attachments/assets/5aba36f4-e9df-4388-a9b6-3b37e0a6ae02" />
+
 
 ### Step 13 - Accessing the uploaded object's URL through a web browser
 
-![Step 13](images/Screenshot-13.png)
+
+<img width="1920" height="330" alt="day3-13" src="https://github.com/user-attachments/assets/17ac1c19-bc69-486d-9c7b-8b78a7970d6d" />
+
 
 ## 4. Result
 
