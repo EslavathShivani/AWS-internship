@@ -47,8 +47,7 @@ A Version Control System (VCS) is a software tool that records changes made to f
 ### Git Workflow – Four Stages
 
 Git follows a workflow consisting of four main stages:
-
-![Git and GitHub Version Control Workflow](images/git-workflow.png)
+<img width="1672" height="941" alt="Git and GitHub Workflow Infographic" src="https://github.com/user-attachments/assets/82bf5b2f-9de6-4a42-be42-261a00ab46c7" />
 
 **Figure: Git and GitHub Version Control Workflow**
 
@@ -97,39 +96,48 @@ The remote repository stores project files and their version history online usin
 
 ### Step 1 - Creating a New Project Folder Named Day-04-Git-Practice
 
-![Step 1](images/Screenshot-01.png)
+<img width="1920" height="1025" alt="day4-1" src="https://github.com/user-attachments/assets/c73da2d7-f3f0-4f7d-86c5-4afe923884d6" />
+
 
 ### Step 2 - Opening the Day-04-Git-Practice Folder in Visual Studio Code
 
-![Step 2](images/Screenshot-02.png)
+<img width="1920" height="1020" alt="day4-2" src="https://github.com/user-attachments/assets/300446bb-0989-459e-a7f4-57fc110da55b" />
+
 
 ### Step 3 - Initializing a Git Repository Using the git init Command
 
-![Step 3](images/Screenshot-03.png)
+<img width="1680" height="311" alt="day4-3" src="https://github.com/user-attachments/assets/5e6067e7-233a-40c8-be30-a0c375cd997c" />
+
 
 ### Step 4 - Checking Repository Status Using the git status Command
 
-![Step 4](images/Screenshot-04.png)
+<img width="1920" height="474" alt="day4-4" src="https://github.com/user-attachments/assets/1c8f1a84-ea91-4643-b93f-7e605aba73d0" />
+
 
 ### Step 5 - Adding the index.html File to the Staging Area Using the git add Command
 
-![Step 5](images/Screenshot-05.png)
+<img width="1920" height="532" alt="day4-5" src="https://github.com/user-attachments/assets/624597de-2204-4fc2-8419-87599d4ef55f" />
+
 
 ### Step 6 - Committing Changes to the Local Repository Using the git commit Command
 
-![Step 6](images/Screenshot-06.png)
+<img width="1920" height="675" alt="day4-6" src="https://github.com/user-attachments/assets/33ecb9fc-f579-4f31-afa9-77e5098aa789" />
+
 
 ### Step 7 - Creating a New GitHub Repository Named Day-04-Git-Practice
 
-![Step 7](images/Screenshot-07.png)
+<img width="1909" height="918" alt="day4-7" src="https://github.com/user-attachments/assets/6c10c519-8c3b-4609-90e3-db7cef5bab2f" />
+
 
 ### Step 8 - Connecting the Local Git Repository to GitHub and Verifying the Remote Repository URL
 
-![Step 8](images/Screenshot-08.png)
+<img width="1519" height="176" alt="day4-8" src="https://github.com/user-attachments/assets/a60d98a3-d338-464a-a78e-85e2a4ab1d99" />
+
 
 ### Step 9 - Pushing Project Files to GitHub Using the git push Command
 
-![Step 9](images/Screenshot-09.png)
+<img width="1518" height="443" alt="day4-9" src="https://github.com/user-attachments/assets/07012a50-196c-4a66-862d-8399a5afeee0" />
+
 
 ## 4. Result
 
