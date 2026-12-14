@@ -83,15 +83,18 @@ These allow users to reserve computing capacity for their EC2 instances in a par
 
 ### Screenshot 1: Launch Instance
 
-![Screenshot 1](images/page-3.png)
+<img width="600"  alt="Screenshot-01" src="https://github.com/user-attachments/assets/aaec870c-a437-40a8-9e10-1e6bfbec561f" />
+
 
 ### Screenshot 2: Launch Instance and Name Configuration
 
-![Screenshot 2](images/page-3.png)
+<img width="600" alt="Screenshot-02" src="https://github.com/user-attachments/assets/5da7d829-f009-4906-ae41-cca8a8205819" />
+
 
 ### Screenshot 3: Ubuntu AMI and Instance Type Selection
 
-![Screenshot 3](images/page-3.png)
+<img width="644" height="346" alt="Screenshot-03" src="https://github.com/user-attachments/assets/b58bbb95-dd89-4d12-99c9-378eb516e601" />
+
 
 ### Screenshot 4: Key Pair and Network Configuration
 
