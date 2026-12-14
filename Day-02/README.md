@@ -83,7 +83,7 @@ These allow users to reserve computing capacity for their EC2 instances in a par
 
 ### Screenshot 1: Launch Instance
 
-<img width="600"  alt="Screenshot-01" src="https://github.com/user-attachments/assets/aaec870c-a437-40a8-9e10-1e6bfbec561f" />
+<img width="600" alt="ay1-1" src="https://github.com/user-attachments/assets/70011aaf-ca9d-475b-8f21-770740162df5" />
 
 
 ### Screenshot 2: Launch Instance and Name Configuration
