@@ -71,7 +71,8 @@ The git log --oneline command was used to display the commit history in a simpli
 
 Command: git log --oneline
 
-<img width="1920" height="556" alt="day6-6" src="https://github.com/user-attachments/assets/bcf7c723-cd40-46ea-a132-be8fb279fab7" />
+<img width="1899" height="484" alt="day6-1" src="https://github.com/user-attachments/assets/3f9e5ee0-e579-4efb-a237-af14e6473f26" />
+
 
 
 
