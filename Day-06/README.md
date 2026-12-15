@@ -71,7 +71,8 @@ The git log --oneline command was used to display the commit history in a simpli
 
 Command: git log --oneline
 
-![Repository Verification and Commit History](images/Screenshot-01.png)
+<img width="1920" height="484" alt="day6-1" src="https://github.com/user-attachments/assets/2117e61c-8e79-4db6-855f-6b6dab801dc6" />
+
 
 **Result:** The working directory, repository status, active branch, and initial commit history were successfully verified.
 
@@ -91,7 +92,8 @@ Command: git log --oneline
 
 This command helps to quickly understand the sequence of commits made in the repository.
 
-![Detailed and Simplified Git History](images/Screenshot-02.png)
+<img width="1932" height="302" alt="day6-2" src="https://github.com/user-attachments/assets/f43eb409-4369-494f-afe4-3fc410243313" />
+
 
 **Result:** Both detailed and simplified commit histories were successfully displayed using Git commands.
 
@@ -127,7 +129,8 @@ The following command was used to verify the currently active branch. The asteri
 
 Command: git branch
 
-![Creating and Switching to a Feature Branch](images/Screenshot-03.png)
+<img width="1932" height="404" alt="day6-3" src="https://github.com/user-attachments/assets/1247917a-f98f-4b8d-a31b-a48b510e1d8f" />
+
 
 **Result:** The feature-about branch was successfully created, verified, and activated.
 
@@ -157,7 +160,8 @@ The git status command was used to check the repository status and identify the 
 
 Command: git status
 
-![Creating and Checking the About HTML File](images/Screenshot-04.png)
+<img width="1920" height="478" alt="day6-4" src="https://github.com/user-attachments/assets/cae7f72b-6d40-4c4a-a282-74395849aa4f" />
+
 
 **Result:** The about.html file was successfully created in the feature-about branch, and its contents and repository status were verified.
 
@@ -211,7 +215,8 @@ The following command was used to list the files available in the feature branch
 
 Command: ls
 
-![Staging, Committing and Verifying Branch Isolation](images/Screenshot-05.png)
+<img width="1920" height="683" alt="day6-5" src="https://github.com/user-attachments/assets/5458ae85-7df8-45dd-9663-f7313364619a" />
+
 
 **Result:** The changes committed in the feature-about branch remained separate from the main branch, demonstrating the concept of branch isolation in Git.
 
@@ -235,7 +240,8 @@ The git branch command was used to list all the available branches in the reposi
 
 Command: git branch
 
-![Creating and Verifying the Contact Feature Branch](images/Screenshot-06.png)
+<img width="1920" height="556" alt="day6-6" src="https://github.com/user-attachments/assets/b9febc08-2af5-425c-b236-32ac4c7440e2" />
+
 
 **Result:** The feature-contact branch was successfully created and activated. All three branches were verified in the repository.
 
