@@ -83,7 +83,8 @@ The git log --oneline command was used to display the commit history in a compac
 git log --oneline
 ```
 
-![Repository Verification and Commit History](images/Screenshot-01.png)
+<img width="940" height="327" alt="image" src="https://github.com/user-attachments/assets/c587e834-26f0-4fc6-871f-f020102351d8" />
+
 
 ### 2. Creating and Committing the Contact Page
 
@@ -129,7 +130,8 @@ git add contact.html
 git commit -m "Add contact page"
 ```
 
-![Creating and Committing the Contact Page](images/Screenshot-02.png)
+<img width="940" height="457" alt="image" src="https://github.com/user-attachments/assets/1a30d834-e578-4c68-bdfe-67da21833484" />
+
 
 ### 3. Performing Fast-Forward Merge
 
@@ -173,7 +175,8 @@ The cat command was used to display the contents of the about.html file and conf
 cat about.html
 ```
 
-![Performing Fast-Forward Merge](images/Screenshot-03.png)
+<img width="940" height="547" alt="image" src="https://github.com/user-attachments/assets/e88c7493-f3ab-4fd9-9dc6-734c7adb587b" />
+
 
 ### 4. Performing Non-Fast-Forward Merge
 
@@ -218,7 +221,8 @@ cat about.html
 cat contact.html
 ```
 
-![Performing Non-Fast-Forward Merge](images/Screenshot-04.png)
+<img width="940" height="537" alt="image" src="https://github.com/user-attachments/assets/7dec56cb-ce29-430b-8842-3edaf82d926b" />
+
 
 ### 5. Verifying Merge Commit and Parent History
 
@@ -272,7 +276,8 @@ The git merge-base command was used to identify the common ancestor shared by th
 git merge-base HEAD^1 HEAD^2
 ```
 
-![Verifying Merge Commit and Parent History](images/Screenshot-05.png)
+<img width="940" height="459" alt="image" src="https://github.com/user-attachments/assets/ae44dff3-f93c-4a70-96ed-28929c40ee51" />
+
 
 ### 6. Deleting Merged Feature Branches
 
@@ -298,7 +303,7 @@ git branch
 
 After deleting the merged feature branches, only the main branch remained in the repository.
 
-![Deleting Merged Feature Branches](images/Screenshot-06.png)
+<img width="940" height="308" alt="image" src="https://github.com/user-attachments/assets/d0c67713-c3d3-42a8-99a7-6b0b9488bc05" />
 
 ### 7. Creating a Team File and Performing Initial Commit
 
@@ -344,7 +349,7 @@ The git commit command was used to save the newly created file in the local repo
 git commit -m "Add team file"
 ```
 
-![Creating a Team File and Performing Initial Commit](images/Screenshot-07.png)
+<img width="940" height="755" alt="image" src="https://github.com/user-attachments/assets/17ce1ab8-98f6-4642-b80c-39b1594a0518" />
 
 ### 8. Creating Branch-A and Modifying the Project Lead
 
@@ -389,7 +394,8 @@ git add team.txt
 git commit -m "Set project lead to Asha"
 ```
 
-![Creating Branch-A and Modifying the Project Lead](images/Screenshot-08.png)
+<img width="940" height="517" alt="image" src="https://github.com/user-attachments/assets/74ec1952-f2de-4921-8a33-b1389bbf232e" />
+
 
 ### 9. Creating Branch-B and Generating a Merge Conflict
 
@@ -464,7 +470,8 @@ The cat command was used to display the contents of team.txt and examine the con
 cat team.txt
 ```
 
-![Creating Branch-B and Generating a Merge Conflict](images/Screenshot-09.png)
+<img width="940" height="658" alt="image" src="https://github.com/user-attachments/assets/dce61d1b-7b55-44ed-bf68-b2e5892e254a" />
+
 
 ### 10. Resolving the Merge Conflict Manually
 
@@ -542,7 +549,8 @@ The git commit command was used to save the resolved changes and complete the me
 git commit -m "Resolve merge conflict in team.txt"
 ```
 
-![Resolving the Merge Conflict Manually](images/Screenshot-10.png)
+<img width="940" height="525" alt="image" src="https://github.com/user-attachments/assets/574afb52-2f8f-44db-ae2f-7498462fc549" />
+
 
 ### 11. Merging the Resolved Branch into Main and Final Verification
 
@@ -606,7 +614,8 @@ Finally, the git log command was used to display the complete commit history in 
 git log --oneline --graph --decorate --all
 ```
 
-![Merging the Resolved Branch into Main and Final Verification](images/Screenshot-11.png)
+<img width="940" height="1066" alt="image" src="https://github.com/user-attachments/assets/7033a073-2814-4634-b06d-0306cc99edb8" />
+
 
 ## 5. RESULT
 
