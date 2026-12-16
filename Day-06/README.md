@@ -11,7 +11,7 @@ The objective of Day 6 was to understand Git Branching and learn how to create, 
 
 The practical session focused on creating feature branches, performing commits independently, switching between branches, and understanding how Git maintains separate development environments for different features.
 
-## 2. Concepts Learned
+## 2. CONCEPTS LEARNED
 
 - **Introduction to Git Branching:** Understanding the concept of branching in Git and how it allows developers to work on different features independently without affecting the main project.
 
@@ -43,7 +43,7 @@ The practical session focused on creating feature branches, performing commits i
 
 - **Understanding Git Branching Workflow:** Learning the basic workflow of creating a branch, switching between branches, making changes, staging files, committing changes, and verifying branch-specific updates.
 
-## 3. Practical Implementation
+## 3. PRACTICAL IMPLEMENTATION
 
 ### 1. Repository Verification and Commit History
 
@@ -51,30 +51,43 @@ The practical session focused on creating feature branches, performing commits i
 
 The pwd command was used to identify the current working directory in which the Git repository was created.
 
-Command: pwd
+**Command:**
+
+```bash
+pwd
+```
 
 #### 1.2 Verifying Git Repository Status
 
 The git status command was used to check the current status of the repository and identify whether any changes were pending.
 
-Command: git status
+**Command:**
+
+```bash
+git status
+```
 
 #### 1.3 Identifying the Active Branch
 
 The git branch --show-current command was used to identify the currently active branch in the Git repository.
 
-Command: git branch --show-current
+**Command:**
+
+```bash
+git branch --show-current
+```
 
 #### 1.4 Displaying the Commit History
 
 The git log --oneline command was used to display the commit history in a simplified format, showing commit IDs and their corresponding commit messages.
 
-Command: git log --oneline
+**Command:**
+
+```bash
+git log --oneline
+```
 
 <img width="1899" height="484" alt="day6-1" src="https://github.com/user-attachments/assets/3f9e5ee0-e579-4efb-a237-af14e6473f26" />
-
-
-
 
 **Result:** The working directory, repository status, active branch, and initial commit history were successfully verified.
 
@@ -84,19 +97,25 @@ Command: git log --oneline
 
 The git log command was used to view complete information about the commits, including commit IDs, author details, dates, and commit messages.
 
-Command: git log
+**Command:**
+
+```bash
+git log
+```
 
 #### 2.2 Displaying Simplified Commit History
 
 The git log --oneline command was used to display commits in a shorter and more readable format.
 
-Command: git log --oneline
+**Command:**
+
+```bash
+git log --oneline
+```
 
 This command helps to quickly understand the sequence of commits made in the repository.
 
 <img width="1898" height="302" alt="day6-2" src="https://github.com/user-attachments/assets/440afba0-892c-457d-87d1-adae3ba5153b" />
-
-
 
 **Result:** Both detailed and simplified commit histories were successfully displayed using Git commands.
 
@@ -106,34 +125,53 @@ This command helps to quickly understand the sequence of commits made in the rep
 
 The git branch command was used to display all the available branches in the repository. Initially, only the main branch was available.
 
-Command: git branch
+**Command:**
+
+```bash
+git branch
+```
 
 #### 3.2 Creating a New Branch
 
 A new branch named feature-about was created using the following command.
 
-Command: git branch feature-about
+**Command:**
+
+```bash
+git branch feature-about
+```
 
 #### 3.3 Verifying the Newly Created Branch
 
 The following command was executed to verify whether the new branch was successfully created.
 
-Command: git branch
+**Command:**
+
+```bash
+git branch
+```
 
 #### 3.4 Switching to the Feature Branch
 
 The git switch command was used to change the active branch from main to feature-about.
 
-Command: git switch feature-about
+**Command:**
+
+```bash
+git switch feature-about
+```
 
 #### 3.5 Checking the Active Branch
 
 The following command was used to verify the currently active branch. The asterisk (*) symbol indicates the active branch.
 
-Command: git branch
+**Command:**
+
+```bash
+git branch
+```
 
 <img width="1885" height="404" alt="day6-3" src="https://github.com/user-attachments/assets/8a9c8060-d5a1-4aea-84ac-428514fbf1bb" />
-
 
 **Result:** The feature-about branch was successfully created, verified, and activated.
 
@@ -143,29 +181,43 @@ Command: git branch
 
 After switching to the feature-about branch, an HTML file named about.html was created using the following command.
 
-Command: echo "<h1>About Us</h1>" > about.html
+**Command:**
+
+```bash
+echo "<h1>About Us</h1>" > about.html
+```
 
 #### 4.2 Adding Content to the HTML File
 
 An additional paragraph was added to the HTML file using the append (>>) operator.
 
-Command: echo "<p>GIR Internship. Day-06, Git Branching.</p>" >> about.html
+**Command:**
+
+```bash
+echo "<p>GIR Internship. Day-06, Git Branching.</p>" >> about.html
+```
 
 #### 4.3 Viewing the File Contents
 
 The cat command was used to display and verify the contents of the newly created HTML file.
 
-Command: cat about.html
+**Command:**
+
+```bash
+cat about.html
+```
 
 #### 4.4 Checking Repository Status
 
 The git status command was used to check the repository status and identify the newly created file as an untracked file.
 
-Command: git status
+**Command:**
+
+```bash
+git status
+```
 
 <img width="1877" height="478" alt="day6-4" src="https://github.com/user-attachments/assets/8e944a5b-efb8-4a71-865a-c7d026e11ad5" />
-
-
 
 **Result:** The about.html file was successfully created in the feature-about branch, and its contents and repository status were verified.
 
@@ -175,53 +227,83 @@ Command: git status
 
 The git add command was used to move the newly created about.html file into the staging area before committing the changes.
 
-Command: git add about.html
+**Command:**
+
+```bash
+git add about.html
+```
 
 #### 5.2 Committing the Changes
 
 The git commit command was used to save the staged changes in the feature-about branch with a meaningful commit message.
 
-Command: git commit -m "Add about page"
+**Command:**
+
+```bash
+git commit -m "Add about page"
+```
 
 #### 5.3 Verifying the Updated Commit History
 
 The updated commit history was checked using the following command to verify that the new commit was successfully recorded.
 
-Command: git log --oneline
+**Command:**
+
+```bash
+git log --oneline
+```
 
 #### 5.4 Switching to the Main Branch
 
 The repository was switched back to the main branch to verify whether the changes made in the feature branch were isolated.
 
-Command: git switch main
+**Command:**
+
+```bash
+git switch main
+```
 
 #### 5.5 Checking Files in the Main Branch
 
 The ls command was used to list the files available in the main branch. The about.html file was not present, demonstrating branch isolation.
 
-Command: ls
+**Command:**
+
+```bash
+ls
+```
 
 #### 5.6 Verifying Main Branch Commit History
 
 The commit history of the main branch was checked to understand the commits available in that branch.
 
-Command: git log --oneline
+**Command:**
+
+```bash
+git log --oneline
+```
 
 #### 5.7 Switching Back to the Feature Branch
 
 The repository was switched back to the feature-about branch to verify the files created in that branch.
 
-Command: git switch feature-about
+**Command:**
+
+```bash
+git switch feature-about
+```
 
 #### 5.8 Verifying Feature Branch Files
 
 The following command was used to list the files available in the feature branch. The about.html file was present in this branch.
 
-Command: ls
+**Command:**
+
+```bash
+ls
+```
 
 <img width="1882" height="683" alt="day6-5" src="https://github.com/user-attachments/assets/b79fa96b-d061-4e32-836c-7a67547fc49b" />
-
-
 
 **Result:** The changes committed in the feature-about branch remained separate from the main branch, demonstrating the concept of branch isolation in Git.
 
@@ -231,23 +313,33 @@ Command: ls
 
 Before creating another feature branch, the repository was switched back to the main branch.
 
-Command: git switch main
+**Command:**
+
+```bash
+git switch main
+```
 
 #### 6.2 Creating and Switching to a New Branch
 
 A new branch named feature-contact was created, and the repository was switched to it using a single command.
 
-Command: git switch -c feature-contact
+**Command:**
+
+```bash
+git switch -c feature-contact
+```
 
 #### 6.3 Verifying All Available Branches
 
 The git branch command was used to list all the available branches in the repository.
 
-Command: git branch
+**Command:**
+
+```bash
+git branch
+```
 
 <img width="1892" height="556" alt="day6-6" src="https://github.com/user-attachments/assets/5f1a99f6-7c1b-4e2f-be61-421ed7ac2df4" />
-
-
 
 **Result:** The feature-contact branch was successfully created and activated. All three branches were verified in the repository.
 
