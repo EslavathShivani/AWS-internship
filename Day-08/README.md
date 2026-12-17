@@ -82,8 +82,6 @@ chmod 400 key1.pem
 ssh -i "key1.pem" ubuntu@<EC2-PUBLIC-DNS>
 ```
 
-![Step 2 - EC2 Instance Details](images/Screenshot-04.png)
-
 - Verified that the connection was successful and accessed the remote server terminal.
 
 <img width="940" height="453" alt="image" src="https://github.com/user-attachments/assets/cf286719-11db-47b7-a194-a79ec43f44dc" />
@@ -217,7 +215,6 @@ java -jar workshop-app.jar
 <img width="940" height="363" alt="image" src="https://github.com/user-attachments/assets/c0244528-3d47-4b22-bde7-8f13cd0cf1a0" />
 
 <img width="940" height="340" alt="image" src="https://github.com/user-attachments/assets/7f87f6a3-ccb2-4dd1-93f5-2364382ed190" />
-<img width="940" height="330" alt="image" src="https://github.com/user-attachments/assets/a12c0fa8-c169-4466-bf7c-1059634dbafb" />
 
 **Security Group Configuration:**
 
