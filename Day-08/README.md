@@ -44,24 +44,30 @@
 - Selected Launch Instance to create a new virtual server.
 - Entered the instance name and selected the required Amazon Machine Image.
 
-![Step 1 - EC2 Dashboard](images/Screenshot-01.png)
+
+<img width="940" height="460" alt="image" src="https://github.com/user-attachments/assets/5d109d27-5e4e-47ff-b973-2188589e2050" />
 
 - Selected the required large instance type as instructed during the session.
 - Configured the key pair and network settings.
 
-![Step 1 - Instance Configuration](images/Screenshot-02.png)
+<img width="940" height="451" alt="image" src="https://github.com/user-attachments/assets/99ab7e6c-4e2f-469e-a7b9-4ff0352185a6" />
+
 
 - Reviewed the configuration and launched the EC2 instance.
 - Checked the EC2 dashboard to verify that the instance was running.
 
-![Step 1 - Successful EC2 Instance Launch](images/Screenshot-03.png)
+
+<img width="940" height="406" alt="image" src="https://github.com/user-attachments/assets/5ea3bf67-3013-4677-9e12-fd1bb3224361" />
+<img width="940" height="430" alt="image" src="https://github.com/user-attachments/assets/af2459f7-2b30-4c64-9351-fbfa5411ff71" />
+<img width="940" height="431" alt="image" src="https://github.com/user-attachments/assets/9a04cf3a-207e-4f92-a285-ab5c034f4f17" />
+
 
 ### Step 2 - Connecting to EC2 Using Git Bash
 
 - Opened Git Bash on the local system.
 - Navigated to the location where the EC2 key pair file was saved.
 - Used SSH to establish a connection with the EC2 instance.
-
+<img width="940" height="453" alt="image" src="https://github.com/user-attachments/assets/92fe09b6-b556-40dc-b189-96a797a85f9f" />
 **Commands:**
 
 ```bash
@@ -80,7 +86,9 @@ ssh -i "key1.pem" ubuntu@<EC2-PUBLIC-DNS>
 
 - Verified that the connection was successful and accessed the remote server terminal.
 
-![Step 2 - Successful SSH Connection](images/Screenshot-05.png)
+<img width="940" height="453" alt="image" src="https://github.com/user-attachments/assets/cf286719-11db-47b7-a194-a79ec43f44dc" />
+
+
 
 ### Step 3 - Accessing the Application Folder
 
@@ -124,7 +132,7 @@ java --version
 sudo apt update
 ```
 
-![Step 3 - Accessing Application Folder](images/Screenshot-06.png)
+<img width="940" height="478" alt="image" src="https://github.com/user-attachments/assets/bc690cc8-243b-4ab4-ae23-94f75c33738a" />
 
 ### Step 4 - Installing Maven
 
@@ -150,7 +158,8 @@ mvn -version
 mvn clean package
 ```
 
-![Step 4 - Installing Maven](images/Screenshot-07.png)
+<img width="940" height="478" alt="image" src="https://github.com/user-attachments/assets/cff0d893-0c67-4d25-be94-0109400f3a18" />
+
 
 ### Step 5 - Building the Spring Boot Application
 
@@ -170,7 +179,8 @@ mvn clean package
 ls target/
 ```
 
-![Step 5 - Maven Build Success](images/Screenshot-08.png)
+<img width="940" height="499" alt="image" src="https://github.com/user-attachments/assets/0a739c40-cc34-457e-8a9c-e021058ec61b" />
+
 
 ### Step 6 - Running the Application
 
@@ -194,7 +204,8 @@ java -jar workshop-app.jar
 - Observed the Spring Boot startup messages in the terminal.
 - Verified that the embedded Tomcat server started successfully and the application was running.
 
-![Step 6 - Running Spring Boot Application](images/Screenshot-09.png)
+<img width="940" height="484" alt="image" src="https://github.com/user-attachments/assets/f6f3564e-adf2-48bc-9300-2a11917eaf3f" />
+
 
 ### Step 7 - Configuring EC2 Inbound Rules
 
@@ -203,9 +214,10 @@ java -jar workshop-app.jar
 - Navigated to the Inbound Rules tab and selected Edit Inbound Rules.
 - Added a new custom TCP rule for the Spring Boot application port.
 
-![Step 7 - Opening Security Groups](images/Screenshot-10.png)
+<img width="940" height="363" alt="image" src="https://github.com/user-attachments/assets/c0244528-3d47-4b22-bde7-8f13cd0cf1a0" />
 
-![Step 7 - Inbound Rules](images/Screenshot-11.png)
+<img width="940" height="340" alt="image" src="https://github.com/user-attachments/assets/7f87f6a3-ccb2-4dd1-93f5-2364382ed190" />
+<img width="940" height="330" alt="image" src="https://github.com/user-attachments/assets/a12c0fa8-c169-4466-bf7c-1059634dbafb" />
 
 **Security Group Configuration:**
 
@@ -216,11 +228,13 @@ java -jar workshop-app.jar
 | Port Range | 8081 (application port) |
 | Source | As configured in the practical |
 
-![Step 7 - Adding Custom TCP Rule](images/Screenshot-12.png)
+<img width="940" height="384" alt="image" src="https://github.com/user-attachments/assets/45166a85-c927-4653-a5c4-bf2b291cbe28" />
+
 
 - Saved the inbound rule to allow access to the application through the configured port.
 
-![Step 7 - Saving Inbound Rules](images/Screenshot-13.png)
+<img width="940" height="370" alt="image" src="https://github.com/user-attachments/assets/ed5fda84-8cc9-41c4-87b3-83b5ae1cb903" />
+
 
 ### Step 8 - Accessing the Application Through Chrome
 
@@ -234,9 +248,11 @@ java -jar workshop-app.jar
 http://<EC2-PUBLIC-IP>:8081
 ```
 
-![Step 8 - EC2 Public IP Address](images/Screenshot-14.png)
+<img width="940" height="370" alt="image" src="https://github.com/user-attachments/assets/dc6ff432-da17-4730-ac54-ff5c9e795fdc" />
 
-![Step 8 - Spring Boot Application in Chrome](images/Screenshot-15.png)
+
+<img width="940" height="486" alt="image" src="https://github.com/user-attachments/assets/059af250-be93-421f-a82d-bf375d65ebbf" />
+
 
 ### Step 9 - Testing Course Registration
 
@@ -245,9 +261,8 @@ http://<EC2-PUBLIC-IP>:8081
 - Submitted the registration form.
 - Verified that the registration confirmation page was displayed successfully.
 
-![Step 9 - Course Registration Page](images/Screenshot-16.png)
+<img width="940" height="429" alt="image" src="https://github.com/user-attachments/assets/aced7c0c-3c38-41d8-a807-23d616cff317" />
 
-![Step 9 - Registration Confirmation](images/Screenshot-17.png)
 
 ## 4. Learning Outcomes
 
