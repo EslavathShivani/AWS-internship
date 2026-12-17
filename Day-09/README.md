@@ -1,6 +1,10 @@
+# INTERNSHIP DAILY REPORT
+
 # Day 9 – Apache Maven
 
-## 1. Introduction to Apache Maven
+**(STU-00045)**
+
+## 1. Concepts Learned
 
 Apache Maven is a build automation and project management tool mainly used for Java projects. It helps developers manage dependencies, compile source code, run tests and package applications.
 
