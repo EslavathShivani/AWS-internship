@@ -254,7 +254,11 @@ A container enters the exited state when its main process finishes. It remains a
 - Connected to the Ubuntu instance using SSH through Git Bash.
 - Verified the connection and accessed the application directory.
 
-![Step 1 - Launch EC2 Instance and Connect](images/Screenshot-01.png)
+
+<img width="940" height="1328" alt="image" src="https://github.com/user-attachments/assets/3d1893dc-e83b-47b6-a6a5-1e03158692fa" />
+<img width="940" height="345" alt="image" src="https://github.com/user-attachments/assets/3d62e67d-2b65-40e4-b230-aa589fb43021" />
+<img width="940" height="599" alt="image" src="https://github.com/user-attachments/assets/e07227a9-6fb0-4e24-b93e-468a65b650f9" />
+
 
 ### Step 2 - Installing Docker
 
@@ -272,7 +276,8 @@ cat Dockerfile
 sudo apt install docker.io
 ```
 
-![Step 2 - Installing Docker](images/Screenshot-02.png)
+<img width="940" height="723" alt="image" src="https://github.com/user-attachments/assets/6754e05f-70eb-40f3-8b81-81098b3ef12e" />
+
 
 ### Step 3 - Checking the Dockerfile
 
@@ -294,7 +299,9 @@ sudo docker run hello-world
 
 The Hello World image was downloaded and executed successfully, confirming that Docker was working.
 
-![Step 3 - Checking Dockerfile and Running Hello World](images/Screenshot-03.png)
+<img width="940" height="607" alt="image" src="https://github.com/user-attachments/assets/a2149fb6-0ba8-4123-b756-b5079bdb036d" />
+
+<img width="940" height="693" alt="image" src="https://github.com/user-attachments/assets/c71a1949-3863-4800-856f-88d19751d9a1" />
 
 ### Step 4 - Building a Docker Image
 
@@ -314,7 +321,7 @@ docker build -t workshop-app:version1 .
 
 The Docker image was built successfully using the project files.
 
-![Step 4 - Building Docker Image](images/Screenshot-04.png)
+<img width="940" height="1028" alt="image" src="https://github.com/user-attachments/assets/e1a45603-b42c-4268-99dc-b5744ba8d800" />
 
 ### Step 5 - Running the Docker Image
 
@@ -327,8 +334,8 @@ docker images
 ```
 
 The generated workshop-app image was verified in the image list.
+<img width="940" height="538" alt="image" src="https://github.com/user-attachments/assets/3755abfa-eb53-4939-a7c0-06672ed1a1f0" />
 
-![Step 5 - Running Docker Image](images/Screenshot-05.png)
 
 ### Step 6 - Stopping and Removing the Container and Image
 
@@ -384,7 +391,9 @@ docker images
 
 The newly built image was verified in the Docker image list.
 
-![Step 7 - Rebuilding Docker Image](images/Screenshot-07.png)
+<img width="940" height="1081" alt="image" src="https://github.com/user-attachments/assets/7008caf4-32f8-4ad9-af78-ce9fa153f0be" />
+
+<img width="940" height="600" alt="image" src="https://github.com/user-attachments/assets/3be7d0fd-6735-46b7-bbb9-a522315ca972" />
 
 ### Step 8 - Running the Container with Port Mapping
 
@@ -404,8 +413,8 @@ docker run --name workshop -p <host_port>:<container_port> -d workshop-app:versi
 - `workshop-app:version1` – Specifies the Docker image.
 
 The Course Registration Portal was accessed through the EC2 public IP address and the mapped application port.
+<img width="940" height="499" alt="image" src="https://github.com/user-attachments/assets/a5d7eee5-2c87-4b66-8f48-1b69ca3703a0" />
 
-![Step 8 - Running Container with Port Mapping](images/Screenshot-08.png)
 
 ### Step 9 - Stopping the Docker Container
 
@@ -419,7 +428,7 @@ docker stop workshop
 
 The container was stopped successfully.
 
-![Step 9 - Stopping Docker Container](images/Screenshot-09.png)
+
 
 ### Step 10 - Verifying Application Shutdown
 
@@ -428,7 +437,9 @@ The container was stopped successfully.
 - The browser displayed the "This site can't be reached" message.
 - This confirmed that the application was no longer accessible after stopping the Docker container.
 
-![Step 10 - Verifying Application Shutdown](images/Screenshot-10.png)
+
+<img width="940" height="429" alt="image" src="https://github.com/user-attachments/assets/bb60d259-47f8-4628-b589-fced25ffa4f4" />
+
 
 ## 5. Learning Outcomes
 
