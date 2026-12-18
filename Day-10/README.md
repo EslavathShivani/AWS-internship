@@ -393,9 +393,13 @@ docker images
 
 The newly built image was verified in the Docker image list.
 
-<img width="940" height="1081" alt="image" src="https://github.com/user-attachments/assets/7008caf4-32f8-4ad9-af78-ce9fa153f0be" />
 
-<img width="940" height="600" alt="image" src="https://github.com/user-attachments/assets/3be7d0fd-6735-46b7-bbb9-a522315ca972" />
+<img width="1425" height="695" alt="day10-9" src="https://github.com/user-attachments/assets/40cf285a-233a-48b9-be91-90ed4728871e" />
+
+
+
+<img width="940" height="601" alt="image" src="https://github.com/user-attachments/assets/81f0f20e-8704-4516-9b32-11a6b541c5fc" />
+
 
 ### Step 8 - Running the Container with Port Mapping
 
