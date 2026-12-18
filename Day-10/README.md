@@ -255,10 +255,14 @@ A container enters the exited state when its main process finishes. It remains a
 - Verified the connection and accessed the application directory.
 
 
-<img width="940" height="1328" alt="image" src="https://github.com/user-attachments/assets/3d1893dc-e83b-47b6-a6a5-1e03158692fa" />
-<img width="940" height="345" alt="image" src="https://github.com/user-attachments/assets/3d62e67d-2b65-40e4-b230-aa589fb43021" />
-<img width="940" height="599" alt="image" src="https://github.com/user-attachments/assets/e07227a9-6fb0-4e24-b93e-468a65b650f9" />
 
+<img width="1901" height="905" alt="day10-1" src="https://github.com/user-attachments/assets/d0003bbf-af90-4a19-87d1-4c9292a304ba" />
+
+
+<img width="1910" height="912" alt="day10-2" src="https://github.com/user-attachments/assets/d418b9b3-2b6d-4834-a45f-93b7afb7065c" />
+
+
+<img width="895" height="841" alt="day10-3" src="https://github.com/user-attachments/assets/682e2b74-269a-4cd0-ab39-6f585f581c42" />
 
 ### Step 2 - Installing Docker
 
@@ -371,8 +375,6 @@ docker ps -a
 docker images
 ```
 
-![Step 6 - Stopping and Removing Container and Image](images/Screenshot-06.png)
-
 ### Step 7 - Rebuilding the Docker Image
 
 After removing the previous Docker image, the image was rebuilt using the same Dockerfile.
@@ -428,6 +430,8 @@ docker stop workshop
 
 The container was stopped successfully.
 
+
+<img width="940" height="136" alt="image" src="https://github.com/user-attachments/assets/b053a461-b33e-4c36-9cbc-6acdd32f1c8e" />
 
 
 ### Step 10 - Verifying Application Shutdown
