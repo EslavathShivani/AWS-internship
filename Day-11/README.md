@@ -47,19 +47,23 @@ docker build -t image_name:tag .
 Opened the AWS EC2 instance connection details and copied the required PEM key for connecting to the instance.
 
 
-[Step 1 - Connecting to EC2](images/day11-step1.png)
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/3c2ccecb-9247-4ac3-8b50-f6d83a24d594" />
+
 
 #### Step 2 - Connecting to the Instance
 
 Connected to the EC2 instance using the PEM key through Git Bash. After establishing the connection, navigated to the workshop project directory.
 
-![Step 2 - Connecting to Instance](images/day11-step2.png)
+<img width="940" height="449" alt="image" src="https://github.com/user-attachments/assets/47d60d96-b2c1-4d72-a5e1-04cf68227176" />
+
+<img width="842" height="603" alt="image" src="https://github.com/user-attachments/assets/e6c78a9b-d4cd-450a-bf19-16cc10a96568" />
 
 #### Step 3 - Searching for Maven on Docker Hub
 
 Opened the Docker Hub website and searched for the Maven image. Explored the available Maven versions to select a suitable base image for the project.
 
-![Step 3 - Searching Maven](images/day11-step3.png)
+<img width="940" height="449" alt="image" src="https://github.com/user-attachments/assets/20cfe4a9-fa09-465d-8963-1c336cd448ea" />
+
 
 #### Step 4 - Selecting the Maven Base Image
 
@@ -67,7 +71,8 @@ Selected the Maven image with the tag `4.0.0-rc-7-eclipse-temurin-25-alpine`. Th
 
 The image reference was copied for use in the Dockerfile.
 
-![Step 4 - Maven Base Image](images/day11-step4.png)
+
+<img width="940" height="546" alt="image" src="https://github.com/user-attachments/assets/3d866841-940a-44f9-839a-cca99719e79b" />
 
 #### Step 5 - Preparing a New Dockerfile
 
@@ -83,7 +88,8 @@ mv Dockerfile Dockerfile-ORJF
 nano Dockerfile
 ```
 
-![Step 5 - Preparing Dockerfile](images/day11-step5.png)
+<img width="940" height="893" alt="image" src="https://github.com/user-attachments/assets/c058833c-e521-4fe4-9275-ec616c5cfb6a" />
+
 
 #### Step 6 - Writing Dockerfile Instructions
 
@@ -120,7 +126,8 @@ ENTRYPOINT ["java", "-jar", "workshop-app.jar"]
 - EXPOSE 8081 documents the application port.
 - ENTRYPOINT starts the Spring Boot application using the generated JAR file.
 
-![Step 6 - Dockerfile Instructions](images/day11-step6.png)
+<img width="940" height="328" alt="image" src="https://github.com/user-attachments/assets/3142377d-d150-4504-9c94-12d2ba1e3ab6" />
+
 
 #### Step 7 - Verifying the Dockerfile
 
@@ -132,7 +139,8 @@ After saving the Dockerfile, displayed its contents using the cat Dockerfile com
 cat Dockerfile
 ```
 
-![Step 7 - Verifying Dockerfile](images/day11-step7.png)
+
+<img width="940" height="361" alt="image" src="https://github.com/user-attachments/assets/8f00b156-9971-4b43-a270-9ad9fac9a553" />
 
 #### Step 8 - Building the Custom Docker Image
 
@@ -144,7 +152,10 @@ Used the Docker build command to create a new image for the workshop application
 docker build -t workshop:v2 .
 ```
 
-![Step 8 - Building Docker Image](images/day11-step8.png)
+<img width="940" height="640" alt="image" src="https://github.com/user-attachments/assets/a4ef5025-44b6-4184-af8b-666258262fbc" />
+
+
+<img width="940" height="598" alt="image" src="https://github.com/user-attachments/assets/8fdd5850-800c-4d6a-a004-43c5bd10bf78" />
 
 #### Step 9 - Running the Custom Image
 
@@ -156,13 +167,14 @@ After successfully building the image, executed it using the docker run command 
 docker run -d --name workshop-app-v2 -p 8081:8081 workshop:v2
 ```
 
-![Step 9 - Running Custom Image](images/day11-step9.png)
+<img width="940" height="137" alt="image" src="https://github.com/user-attachments/assets/cf72c78a-1642-43ee-a375-febb3ef9b579" />
 
 #### Step 10 - Accessing the Registration Portal
 
 Opened the application through the browser using the mapped port. The workshop registration portal was displayed successfully, confirming that the application was running inside the Docker container.
 
-![Step 10 - Registration Portal](images/day11-step10.png)
+<img width="940" height="499" alt="image" src="https://github.com/user-attachments/assets/b2eeaba9-5912-4e94-a3fa-c8215cf52b7a" />
+
 
 #### Step 11 - Accessing the Running Container
 
@@ -173,8 +185,9 @@ Used the docker exec command with the container ID to enter the running containe
 ```bash
 docker exec -it <container_id> /bin/bash
 ```
+<img width="940" height="264" alt="image" src="https://github.com/user-attachments/assets/98a140fe-84da-452f-bd9b-71900db8bb82" />
 
-![Step 11 - Accessing Running Container](images/day11-step11.png)
+
 
 ### 5. Key Learnings
 
