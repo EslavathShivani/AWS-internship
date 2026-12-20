@@ -106,13 +106,15 @@ docker ps -a
 
 Opened the AWS EC2 instance connection details and copied the required PEM key for connecting to the instance.
 
-![Step 1 - EC2 Instance Dashboard](images/Screenshot-01.png)
+<img width="940" height="448" alt="image" src="https://github.com/user-attachments/assets/5ce8f5e7-f62b-447f-99ed-210b26af584b" />
 
 ### Step 2 – Connecting to the Instance
 
 Connected to the EC2 instance using the PEM key through Git Bash. After establishing the connection, navigated to the workshop project directory.
 
-![Step 2 - Connecting to the EC2 Instance](images/Screenshot-02.png)
+<img width="940" height="499" alt="image" src="https://github.com/user-attachments/assets/6176db75-663c-4169-a0b2-f393ce6448fb" />
+<img width="940" height="530" alt="image" src="https://github.com/user-attachments/assets/cac02a8d-c91f-4535-b2ac-65ab62e05139" />
+
 
 ### Step 3 - Check the Local Docker Images
 
@@ -124,7 +126,8 @@ docker images
 
 This displays the repository, tag, image ID, creation time, and size. The local image list includes images such as workshop-app:v1 and workshop-app:v2.
 
-![Step 3 - Checking Local Docker Images](images/Screenshot-03.png)
+<img width="940" height="173" alt="image" src="https://github.com/user-attachments/assets/a4e2d720-cf5a-4f3e-b29b-1500eb495d5e" />
+
 
 ### Step 4 - Understand Image Names and Tags
 
@@ -151,10 +154,10 @@ eslavathshivani/workshop:v2
 3. Open My Hub → Repositories.
 4. Create a repository named workshop-app.
 5. Select the visibility you need. A public repository can be pulled by anyone; use private visibility for work that should not be public.
+<img width="940" height="456" alt="image" src="https://github.com/user-attachments/assets/9c54ef6c-88f5-470f-9df9-e720780d6d8d" />
 
-![Step 5 - Docker Hub Repository](images/Screenshot-04.png)
+<img width="940" height="450" alt="image" src="https://github.com/user-attachments/assets/e5f8abd1-7dfa-414d-bb29-4fb4c7542744" />
 
-![Step 5 - Creating Personal Access Token](images/Screenshot-05.png)
 
 ### Step 6 – Login to Docker Hub Using Git Bash and Tag the Local Image
 
@@ -178,7 +181,8 @@ docker images
 
 Logged in to Docker Hub using the username and Personal Access Token (PAT). The local Docker image was tagged with the Docker Hub repository name and version number.
 
-![Step 6 - Docker Login and Image Tagging](images/Screenshot-06.png)
+
+<img width="940" height="421" alt="image" src="https://github.com/user-attachments/assets/b1dd8135-aa94-4a32-a115-162e309c82c9" />
 
 ### Step 7 - Push the Image to Docker Hub
 
@@ -192,7 +196,8 @@ The docker push command was used to upload the tagged Docker image from the EC2 
 
 Docker uploaded the image layers and displayed the push completion details.
 
-![Step 7 - Pushing Image to Docker Hub](images/Screenshot-07.png)
+<img width="940" height="308" alt="image" src="https://github.com/user-attachments/assets/c5ea4a81-30bb-429b-a7b0-966170ec250a" />
+
 
 ### Step 8 - Verify the Image on Docker Hub
 
@@ -201,7 +206,8 @@ Docker uploaded the image layers and displayed the push completion details.
 3. Open the Tags tab.
 4. Confirm that tag v2 is listed.
 
-![Step 8 - Verifying Image on Docker Hub](images/Screenshot-08.png)
+<img width="940" height="451" alt="image" src="https://github.com/user-attachments/assets/977f8346-9fa2-4b9a-b938-740d14b3a126" />
+
 
 ### Step 9 - Pull the Image
 
@@ -223,7 +229,8 @@ After pulling the image, the available Docker images were checked.
 docker images
 ```
 
-![Step 9 - Pulling Image from Docker Hub](images/Screenshot-09.png)
+<img width="940" height="204" alt="image" src="https://github.com/user-attachments/assets/65a131a4-c43f-4138-808c-51e0ccce3e8f" />
+
 
 ### Step 10 – To Remove Local Containers and Images
 
@@ -235,7 +242,8 @@ This fails because docker images prints a formatted table, not just image IDs. D
 docker rmi $(docker images)
 ```
 
-![Step 10 - Removing Local Containers and Images](images/Screenshot-10.png)
+<img width="940" height="272" alt="image" src="https://github.com/user-attachments/assets/0b660655-d215-4c2a-aed2-a3fae3c11b5b" />
+
 
 ### Step 11 - Stop a Running Container
 
@@ -246,8 +254,9 @@ The command expects a container name or ID, not an image tag. For example, works
 ```bash
 docker stop CONTAINER_NAME_OR_ID
 ```
+<img width="940" height="155" alt="image" src="https://github.com/user-attachments/assets/710374f8-060f-449a-b9e2-c203266f4a2a" />
 
-![Step 11 - Stopping a Running Container](images/Screenshot-11.png)
+
 
 ## 4. Key Learnings
 
