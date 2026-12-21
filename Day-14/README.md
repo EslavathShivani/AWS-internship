@@ -87,6 +87,7 @@ Added a route with the Internet Gateway as the target to allow internet-bound tr
 ### Step 8 - Associating the Public Subnet
 
 Associated the public subnet with the public route table so that the subnet could use the configured Internet Gateway route.
+
 <img width="940" height="445" alt="image" src="https://github.com/user-attachments/assets/4da6f286-8716-4244-bdf3-e740fa56de70" />
 
 
@@ -118,8 +119,11 @@ Associated the private subnet with the private route table so that the resources
 ### Step 13 - Launching a Public EC2 Instance
 
 Created an EC2 instance inside the public subnet. This instance was used to verify public subnet connectivity and to connect to the private instance.
-<img width="940" height="449" alt="image" src="https://github.com/user-attachments/assets/6bbb2b12-227b-44f8-9963-e6aa3851eae0" />
-<img width="940" height="450" alt="image" src="https://github.com/user-attachments/assets/30bd8b05-7ed1-417e-aed0-27ade48ea17a" />
+
+
+<img width="940" height="449" alt="image" src="https://github.com/user-attachments/assets/2a15217d-7c2c-4e5e-8fb8-0d35db776e9d" />
+
+<img width="940" height="450" alt="image" src="https://github.com/user-attachments/assets/829480ab-dee9-4b3a-bbe9-7616a6808343" />
 
 
 ### Step 14 - Connecting to the Public EC2 Instance
