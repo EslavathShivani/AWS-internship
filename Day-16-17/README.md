@@ -233,7 +233,6 @@ aws s3api put-bucket-ownership-controls \
 This will cover uploading files, checking object permissions, and verifying uploaded objects.
 
 <img width="940" height="445" alt="image" src="https://github.com/user-attachments/assets/713cd98d-df84-4498-bc0e-510de9ad959f" />
-
 <img width="940" height="451" alt="image" src="https://github.com/user-attachments/assets/4e1095be-d348-4faa-a855-8617b8a51e65" />
 <img width="940" height="452" alt="image" src="https://github.com/user-attachments/assets/88391cb4-ab59-4404-a36e-8e08b4db4fe5" />
 <img width="940" height="446" alt="image" src="https://github.com/user-attachments/assets/600c074e-e7ac-4fb5-9351-615fb5898d26" />
