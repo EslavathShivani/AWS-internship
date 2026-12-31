@@ -1,0 +1,425 @@
+
+# INTERNSHIP DAILY REPORT
+
+# Day 22 & Day 23 – Jenkins Master-Slave Architecture, Agent Configuration and Docker Integration
+
+**(STU-00045)**
+
+## 1. Objectives
+
+To understand Jenkins Master-Slave architecture and learn how to configure and connect Jenkins agents. To explore Jenkins tools, credentials and Docker integration for executing automated pipeline tasks on slave nodes.
+
+## 2. Concepts Learned
+
+### 1. Jenkins Master-Slave Architecture
+
+Learned how Jenkins works using Master-Slave architecture. The master node controls and manages the entire build process. Slave nodes perform the tasks assigned by the master. This architecture helps distribute workloads between multiple machines. It also improves the efficiency of CI/CD pipeline execution.
+
+### 2. Jenkins Nodes and Agents
+
+Learned about Jenkins nodes and agents and their importance in distributed builds. A node is a machine where Jenkins performs tasks. An agent is a program that runs on a node and executes the assigned jobs. Agents help distribute workloads instead of running every task on the master. This makes pipeline execution more flexible and efficient.
+
+### 3. Built-in Node
+
+Learned about the built-in node, which is available by default in Jenkins. It is the machine where the Jenkins controller runs. It can also execute build jobs and pipeline tasks. Understood that additional agent nodes can be created to share the workload. This helps manage build execution across different machines.
+
+### 4. Slave Node Configuration
+
+Learned how to create a new slave node in Jenkins using the Manage Jenkins section. Understood how to provide a node name and select the Permanent Agent option. Also learned about remote root directory, number of executors and labels. These settings help Jenkins identify and manage the agent. The configured agent can execute pipeline tasks assigned by the master.
+
+### 5. SSH Connection
+
+Learned how Jenkins connects to remote EC2 instances using SSH. Understood the role of SSH usernames and private keys in secure authentication. Practised connecting to an EC2 instance using Git Bash. Also learned how Jenkins uses SSH credentials to launch an agent. This connection allows the master to communicate with the slave node.
+
+### 6. Jenkins Tools Configuration
+
+Learned how to configure tools required for pipeline execution in Jenkins. Explored the Tools section under Manage Jenkins. Understood how to configure JDK and Maven installations. These tools are required to compile, test and build Java applications. Proper tool configuration helps Jenkins execute pipeline stages correctly.
+
+### 7. Build Parameters
+
+Learned about build parameters and their purpose in Jenkins pipelines. Parameters allow users to provide input values before starting a build. They can be used to select branches, environments or other build options. This makes pipeline execution more flexible. Parameters also help reuse the same pipeline for different requirements.
+
+### 8. Environment Variables
+
+Learned about environment variables and their use in Jenkins pipelines. They store values that can be accessed during pipeline execution. These variables help manage configuration details and application settings. They can also be used to pass information between pipeline steps. Environment variables make pipeline scripts easier to manage.
+
+### 9. Jenkins Credentials
+
+Learned how Jenkins stores sensitive information securely using the Credentials section. Explored different credential types, including username and password and SSH private key. Understood how credentials are used to connect with external services. Practised adding Docker Hub login details in Jenkins. These credentials help avoid writing passwords directly inside pipeline scripts.
+
+### 10. Docker Integration
+
+Learned how Docker is integrated with Jenkins for application deployment. Understood how Docker images are created using a Dockerfile. Explored Docker Hub repositories for storing application images. Also learned how Jenkins can log in to Docker Hub and push images using stored credentials. This integration helps automate application packaging and deployment.
+
+### 11. Jenkins Plugins
+
+Learned about Jenkins plugins and their importance in extending Jenkins functionality. Explored the Plugin Manager under Manage Jenkins. Understood how to search for required plugins in the Available Plugins section. Practised selecting and installing a plugin. Plugins provide additional support for tools and technologies used in CI/CD pipelines.
+
+### 12. Pipeline Agent Configuration
+
+Learned how to configure the agent section in a Jenkins pipeline script. Understood how labels are used to select a particular Jenkins agent. Practised assigning pipeline tasks to the slave node using its label. Also learned how to update and save pipeline configurations. This allows Jenkins to execute pipeline stages on the selected agent instead of the built-in node.
+
+## 3. Practical Implementation
+
+### Step 1 - Checking Available Elastic IP Addresses
+
+Opened the AWS EC2 dashboard and selected Elastic IP Addresses. Checked the available Elastic IP addresses for the Jenkins master instance.
+
+
+
+### Step 2 - Selecting an Elastic IP Address
+
+Selected an Elastic IP address and reviewed its network settings before associating it with the EC2 instance.
+
+![Step 2 - Selecting an Elastic IP Address](images/Screenshot-02.png)
+
+### Step 3 - Allocating the Elastic IP Address
+
+Allocated the Elastic IP address and checked the success message displayed by AWS.
+
+![Step 3 - Allocating the Elastic IP Address](images/Screenshot-03.png)
+
+### Step 4 - Associating the Elastic IP with EC2
+
+Selected the EC2 instance and its network interface to associate the Elastic IP address with the Jenkins master.
+
+![Step 4 - Associating Elastic IP with EC2](images/Screenshot-04.png)
+
+### Step 5 - Verifying Elastic IP Association
+
+Checked the Elastic IP page and confirmed that the selected public IP address was associated with the EC2 instance.
+
+![Step 5 - Verifying Elastic IP Association](images/Screenshot-05.png)
+
+### Step 6 - Checking EC2 Instances
+
+Opened the EC2 Instances page and checked the Jenkins master instance and its public IP address.
+
+![Step 6 - Checking EC2 Instances](images/Screenshot-06.png)
+
+### Step 7 - Adding the Docker Push Stage
+
+Opened the Jenkinsfile in VS Code and added a Docker Push stage. This stage uses Jenkins credentials to log in to Docker Hub and push the application image to the repository.
+
+![Step 7 - Adding Docker Push Stage](images/Screenshot-07.png)
+
+### Step 8 - Checking Jenkins and Docker Status
+
+Opened Git Bash and connected to the Jenkins master. Checked the Jenkins service, available Docker images and running containers.
+
+**Commands:**
+
+```bash
+sudo systemctl status jenkins
+```
+
+```bash
+sudo docker images
+```
+
+```bash
+sudo docker ps
+```
+
+![Step 8 - Checking Jenkins and Docker Status](images/Screenshot-08.png)
+
+### Step 9 - Saving the Updated Jenkinsfile
+
+Opened the Jenkins pipeline configuration and checked the Docker Push stage. Saved the updated pipeline script.
+
+![Step 9 - Saving the Updated Jenkinsfile](images/Screenshot-09.png)
+
+### Step 10 - Checking Pipeline Execution
+
+Opened the Jenkins Stage View and checked the execution status of the Git Checkout, Test, Build, Docker Image and Docker Deploy stages.
+
+![Step 10 - Checking Pipeline Execution](images/Screenshot-10.png)
+
+### Step 11 - Opening Jenkins Credentials
+
+Opened Manage Jenkins and selected Credentials. This section is used to store usernames and passwords securely.
+
+![Step 11 - Opening Jenkins Credentials](images/Screenshot-11.png)
+
+### Step 12 - Adding New Credentials
+
+Opened the Credentials page and selected Add Credentials to create credentials for Docker Hub.
+
+![Step 12 - Adding New Credentials](images/Screenshot-12.png)
+
+### Step 13 - Selecting Credential Type
+
+Selected Username with password as the credential type. This allows Jenkins to store the Docker Hub login details.
+
+![Step 13 - Selecting Credential Type](images/Screenshot-13.png)
+
+### Step 14 - Entering Docker Hub Details
+
+Entered the Docker Hub username and password. Added a credential ID and description, then clicked Create.
+
+![Step 14 - Entering Docker Hub Details](images/Screenshot-14.png)
+
+### Step 15 - Checking Saved Credentials
+
+Returned to the Credentials page and checked whether the Docker Hub credentials were saved successfully.
+
+![Step 15 - Checking Saved Credentials](images/Screenshot-15.png)
+
+### Step 16 - Checking Docker Push Stage
+
+Opened Jenkins Stage View and checked the pipeline after adding Docker Hub credentials. Observed the status of the Docker Push stage.
+
+![Step 16 - Checking Docker Push Stage](images/Screenshot-16.png)
+
+### Step 17 - Launching a New EC2 Instance
+
+Opened the AWS EC2 Launch Instance page to create a new instance for the Jenkins agent. Entered the instance name and selected the required operating system.
+
+![Step 17 - Launching a New EC2 Instance](images/Screenshot-17.png)
+
+### Step 18 - Selecting Instance Type and Key Pair
+
+Selected the required EC2 instance type and configured the key pair. The key pair is used to connect securely to the instance.
+
+![Step 18 - Selecting Instance Type and Key Pair](images/Screenshot-18.png)
+
+### Step 19 - Configuring Network Settings, Storage and Launching the Instance
+
+Configured the network settings and selected the required security group for the new EC2 instance. Checked the storage settings and reviewed the instance configuration. Clicked Launch Instance to create the new EC2 instance.
+
+![Step 19 - Configuring Network Settings and Launching Instance](images/Screenshot-19.png)
+
+### Step 20 - Checking the New EC2 Instance
+
+Opened the EC2 Instances page and checked the newly created instance and its status.
+
+![Step 20 - Checking the New EC2 Instance](images/Screenshot-20.png)
+
+### Step 21 - Connecting to the EC2 Agent Using SSH
+
+Opened Git Bash and changed the hostname of the new EC2 instance to slave1. Reconnected to the instance using SSH and checked the connection.
+
+**Commands:**
+
+```bash
+sudo hostnamectl set-hostname slave1
+```
+
+```bash
+exit
+```
+
+```bash
+ssh -i <key-file.pem> ubuntu@<public-ip>
+```
+
+![Step 21 - Connecting to EC2 Agent Using SSH](images/Screenshot-21.png)
+
+### Step 22 - Opening Jenkins Nodes
+
+Opened Manage Jenkins and selected Nodes. Clicked New Node to add the newly created EC2 instance as a Jenkins agent.
+
+![Step 22 - Opening Jenkins Nodes](images/Screenshot-22.png)
+
+### Step 23 - Creating a Jenkins Agent
+
+Entered the node name as jenkins_slave1 and selected Permanent Agent. This creates a separate machine to perform Jenkins build tasks.
+
+![Step 23 - Creating a Jenkins Agent](images/Screenshot-23.png)
+
+### Step 24 - Selecting SSH Credentials
+
+Selected SSH Username with private key as the credential type. This method is used to connect Jenkins with the agent securely.
+
+![Step 24 - Selecting SSH Credentials](images/Screenshot-24.png)
+
+### Step 25 - Adding the Agent Private Key
+
+Entered the SSH username and added the private key. Created the credential for connecting the Jenkins controller to the agent.
+
+![Step 25 - Adding the Agent Private Key](images/Screenshot-25.png)
+
+### Step 26 - Configuring Jenkins Agent Details
+
+Entered the agent details, including the remote root directory, number of executors and labels. Selected the required launch method and availability settings.
+
+![Step 26 - Configuring Jenkins Agent Details](images/Screenshot-26.png)
+
+### Step 27 - Checking Jenkins Nodes
+
+Opened the Nodes page and checked the available Jenkins nodes. Verified that jenkins_slave1 was added to the list.
+
+![Step 27 - Checking Jenkins Nodes](images/Screenshot-27.png)
+
+### Step 28 - Opening the Jenkins Agent
+
+Opened the jenkins_slave1 agent page and checked its details. Selected Launch agent to start the connection process.
+
+![Step 28 - Opening the Jenkins Agent](images/Screenshot-28.png)
+
+### Step 29 - Checking Agent Connection
+
+Tried to connect the Jenkins agent using the launch option. Checked the displayed message and connection details.
+
+![Step 29 - Checking Agent Connection](images/Screenshot-29.png)
+
+### Step 30 - Observing Agent Status
+
+Checked the Jenkins agent page and observed the connection warning. The agent was not yet connected successfully.
+
+![Step 30 - Observing Agent Status](images/Screenshot-30.png)
+
+### Step 31 - Checking Java and Maven Installation
+
+Opened Git Bash and connected to the slave node. Checked whether Java and Maven were installed. The terminal showed that these commands were not available.
+
+**Commands:**
+
+```bash
+mvn -v
+```
+
+```bash
+java -v
+```
+
+```bash
+sudo apt update
+```
+
+![Step 31 - Checking Java and Maven Installation](images/Screenshot-31.png)
+
+### Step 32 - Installing Docker on the Agent
+
+Started installing Docker on the slave node. Docker is required to run container-related tasks on the agent.
+
+**Command:**
+
+```bash
+sudo apt install docker.io -y
+```
+
+![Step 32 - Installing Docker on the Agent](images/Screenshot-32.png)
+
+### Step 33 - Adding the User to the Docker Group
+
+Added the Ubuntu user to the Docker group and checked the group membership. This allows the user to access Docker with the required permissions.
+
+**Commands:**
+
+```bash
+sudo usermod -aG docker ubuntu
+```
+
+```bash
+groups ubuntu
+```
+
+```bash
+sudo docker ps
+```
+
+![Step 33 - Adding User to Docker Group](images/Screenshot-33.png)
+
+### Step 34 - Opening Jenkins Tool Configuration
+
+Opened Manage Jenkins and selected Tools. This section is used to configure tools required for pipeline execution.
+
+![Step 34 - Opening Jenkins Tool Configuration](images/Screenshot-34.png)
+
+### Step 35 - Configuring JDK in Jenkins Tools
+
+Opened the JDK installations section and added a JDK configuration. Entered the required name and installation details.
+
+![Step 35 - Configuring JDK in Jenkins Tools](images/Screenshot-35.png)
+
+### Step 36 - Opening Jenkins Plugin Manager
+
+Returned to Manage Jenkins and selected Plugins. This section is used to install additional Jenkins plugins.
+
+![Step 36 - Opening Jenkins Plugin Manager](images/Screenshot-36.png)
+
+### Step 37 - Searching for the Required Plugin
+
+Opened Available Plugins and searched for the required plugin. Selected the plugin and started the installation process.
+
+![Step 37 - Searching for the Required Plugin](images/Screenshot-37.png)
+
+### Step 38 - Checking Plugin Installation
+
+Opened Download Progress and checked the plugin installation status. Observed the progress and installation messages.
+
+![Step 38 - Checking Plugin Installation](images/Screenshot-38.png)
+
+### Step 39 - Configuring JDK Installation
+
+Opened Jenkins Tools and added the JDK installation details. Entered the JDK name and Java installation path, then saved the configuration.
+
+![Step 39 - Configuring JDK Installation](images/Screenshot-39.png)
+
+### Step 40 - Updating the Jenkins Pipeline Agent
+
+Opened the Jenkins pipeline configuration and updated the agent section in the pipeline script. Saved the changes to apply the new agent configuration.
+
+![Step 40 - Updating Jenkins Pipeline Agent](images/Screenshot-40.png)
+
+### Step 41 - Updating Packages and Installing Java
+
+Connected to the Jenkins slave node using Git Bash. Updated the Ubuntu package list using sudo apt update and started installing OpenJDK 21. Java is required to run the Jenkins agent process on the slave machine.
+
+![Step 41 - Updating Packages and Installing Java](images/Screenshot-41.png)
+
+### Step 42 - Verifying Java and Docker Services
+
+Verified the Java installation using java --version. Also checked the Docker service using sudo systemctl status docker. Confirmed that Java 21 was installed and Docker was active and running.
+
+**Commands:**
+
+```bash
+java --version
+```
+
+```bash
+sudo systemctl status docker
+```
+
+![Step 42 - Verifying Java and Docker Services](images/Screenshot-42.png)
+
+### Step 43 - Opening Jenkins Node Configuration
+
+Opened Manage Jenkins and selected the Nodes section. This section is used to manage Jenkins built-in nodes and additional agent nodes.
+
+![Step 43 - Opening Jenkins Node Configuration](images/Screenshot-43.png)
+
+### Step 44 - Checking Jenkins Agent Logs
+
+Opened the Log section of jenkins_slave1 to monitor the SSH connection and agent startup process. Checked the connection details and authentication messages.
+
+![Step 44 - Checking Jenkins Agent Logs](images/Screenshot-44.png)
+
+### Step 45 - Verifying Successful Agent Connection
+
+Checked the Jenkins agent log and verified the message "Agent successfully connected and online". This confirmed that the Jenkins master successfully established communication with the slave node.
+
+![Step 45 - Verifying Successful Agent Connection](images/Screenshot-45.png)
+
+### Step 46 - Verifying Successful Jenkins Pipeline Execution
+
+Opened the Jenkins Stage View and checked Build #16. All seven pipeline stages, including Tool Install, Git Checkout, Test, Build, Docker Image, Docker Deploy and Docker Push, completed successfully.
+
+
+
+## 4. Key Learnings
+
+- Learned how to install and configure Jenkins on an AWS EC2 instance.
+- Understood Jenkins pipeline creation and configuration.
+- Learned to integrate GitHub with Jenkins for source code checkout.
+- Practised automating Maven testing and application builds.
+- Understood Docker image creation and container deployment.
+- Learned to configure Docker Hub credentials and push images to a repository.
+- Understood how to connect Jenkins agents using SSH credentials.
+- Learned to monitor pipeline execution and troubleshoot build failures.
+
+## 5. Conclusion
+
+Successfully explored Jenkins-based CI/CD automation by integrating GitHub, Maven, Docker and Docker Hub. Learned how to configure Jenkins agents, execute pipeline stages and identify errors during automated application deployment.
